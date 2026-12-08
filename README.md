@@ -76,4 +76,6 @@ mkdir -p ~/.claude/skills/k-site-tells && cp SKILL.md k_site_tells.py ~/.claude/
 
 1999년부터 웹디자인을 해 온 1인 스튜디오 creav 가 실제 의뢰용 견본을 만들며 정리했습니다. 견본은 https://web.creav.kr 에 있습니다.
 
+이미 만든 사이트를 디자이너에게 맡겨 손보고 싶으면 크몽 [AI로 만든 홈페이지, 디자이너가 AI 티를 빼 드립니다](https://kmong.com/gig/898738) 를 보십시오.
+
 MIT 라이선스.
