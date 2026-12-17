@@ -38,7 +38,9 @@ description: 한국 업체(병원·필라테스·세무·인테리어·펜션 �
 2. 검사기를 돌립니다.
 
 ```bash
-python3 k_site_tells.py index.html
+python3 ~/.claude/skills/k-site-tells/k_site_tells.py <만든 html 파일 또는 주소>
 ```
+
+다른 프로젝트나 세션에서도 위 경로로 그대로 돌립니다(스킬 폴더에 검사기가 들어 있습니다). 브라우저에서 쓰는 판: https://creav-studio.github.io/k-site-tells/ (HTML을 붙여 넣어 검사, 서버 전송 없음).
 
 점수가 6을 넘으면 걸린 항목부터 고칩니다. 0점이 좋은 디자인이라는 뜻은 아닙니다. 검사기는 바닥선이고, 팔릴 디자인인지는 1번의 실제 사이트들과 나란히 놓고 봐야 압니다.
